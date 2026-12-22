@@ -1854,8 +1854,8 @@ test.each(["reject", "stall"] as const)(
       }
       if (!stopped) await handle.daemon.stop();
       await Promise.all([run, peerRun]);
-      await rm(path.dirname(handle.paseoHome), { recursive: true, force: true });
-      await rm(handle.workDir, { recursive: true, force: true });
+      // The peer's turn ends after shutdown, so drain its writes before the directories go.
+      await handle.close();
     }
   },
   30_000,

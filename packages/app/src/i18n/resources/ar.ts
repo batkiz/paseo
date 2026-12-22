@@ -3997,12 +3997,11 @@ export const ar: TranslationResources = {
       addErrorTitle: "Unable to add provider",
       updateErrorTitle: "غير قادر على تحديث الموفر",
       instance: {
-        save: "حفظ",
         saveField: "حفظ {{label}}",
         clear: "مسح",
         clearField: "مسح {{label}}",
         secretSaved: "محفوظ",
-        secretMissing: "غير معيّن",
+        notSet: "غير معيّن",
         settings: "الإعدادات",
         name: "الاسم",
         description: "الوصف",
@@ -4010,7 +4009,6 @@ export const ar: TranslationResources = {
         namePlaceholder: "مثلاً: العمل",
         signInTitle: "تسجيل الدخول من الطرفية",
         command: "الأمر",
-        copy: "نسخ",
         copySignInCommand: "نسخ أمر تسجيل الدخول",
         duplicate: "تكرار",
         duplicateHint: "نسخة أخرى بإعداداتها وتسجيل دخولها",
@@ -4030,6 +4028,12 @@ export const ar: TranslationResources = {
         removeHint: "يحذفه مع مجلده ومفاتيحه المحفوظة",
         removeMessage:
           "سيؤدي هذا إلى حذف المزوّد ومجلده المنفصل ومفاتيحه المحفوظة. لا يمكن التراجع عن ذلك.",
+        copyLabel: "إنشاء نسخة",
+        secretRequiredTitle: "{{field}} مطلوب",
+        secretRequiredDescription: "أدخل {{field}} في الإعدادات أدناه لإكمال الإعداد.",
+        removeHintWithoutFolder: "يحذفه مع مفاتيحه المحفوظة",
+        removeMessageWithoutFolder:
+          "سيؤدي هذا إلى حذف المزود ومفاتيحه المحفوظة. لا يمكن التراجع عن ذلك.",
       },
       actions: {
         menu: "{{name}} actions",
